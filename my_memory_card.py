@@ -192,7 +192,3 @@ next_question()
 window.resize(400, 300)
 window.show()
 app.exec()
-
-
-# Это мое второе изменение файла на github
-print('Изменено!')
